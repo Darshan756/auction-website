@@ -19,6 +19,7 @@ from django.urls import path,include
 from django.conf import settings
 from django.conf.urls.static import static
 
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include('user_accounts.urls')),
@@ -26,3 +27,13 @@ urlpatterns = [
 
 if settings.DEBUG:
     urlpatterns + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+
+
+# Change site header
+admin.site.site_header = "My Reverse Auction Admin"
+
+# Change site title (browser tab)
+admin.site.site_title = "Reverse Auction Admin Portal"
+
+# Change index page title
+admin.site.index_title = "Welcome to Reverse Auction Administration"

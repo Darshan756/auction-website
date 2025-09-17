@@ -76,7 +76,7 @@ class CustomUserModel(AbstractBaseUser,PermissionsMixin):
         return f'{self.address_line_1} {self.address_line_2}'
     
     def __str__(self):
-        return f' {self.email} {self.user_role} {self.organization_type}'
+        return f' {self.email} '
     
 
     

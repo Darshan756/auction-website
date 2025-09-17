@@ -1,0 +1,44 @@
+.activation-container {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f6f8;
+  padding: 20px;
+}
+
+.activation-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  text-align: center;
+}
+
+.activation-title {
+  margin-bottom: 20px;
+  color: #2d3748;
+}
+
+.activation-message {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.activation-note {
+  font-size: 14px;
+  color: #718096;
+}
+
+
+.register-link {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
+
